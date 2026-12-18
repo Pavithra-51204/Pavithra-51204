@@ -5,8 +5,6 @@ I'm a Computer Science and Engineering graduate interested in building intellige
 
 I enjoy experimenting with emerging technologies, building end-to-end projects, and understanding how systems work under the hood. From developing multi-agent AI workflows to engineering reliable infrastructure, I'm always exploring ways to turn ideas into practical solutions.
 
-Currently working as an **Associate Engineer at Kaar Technologies**, exploring AI adoption and business value across enterprise customer projects.
-
 ## 🌱 What I'm Currently Exploring
 - **Agentic AI & Multi-Agent Systems**: Building autonomous agents, experimenting with LangGraph, MCP, tool calling, and agent orchestration.
 - **Generative AI & LLM Engineering**: Exploring RAG architectures, vector databases, LLM evaluation, and production-ready AI applications.
@@ -69,7 +67,6 @@ Currently working as an **Associate Engineer at Kaar Technologies**, exploring A
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## 📫 How to Reach Me
-- **Portfolio**: [Pavithra Manogaran](https://pavithra-manogaran.netlify.app)
 - **GitHub**: [Pavithra-51204](https://github.com/Pavithra-51204)
 - **LinkedIn**: [Pavithra Manogaran](https://www.linkedin.com/in/pavithra-manogaran-070b15259/)
 - **Email**: [pavithra.manogaran2004@gmail.com](mailto:pavithra.manogaran2004@gmail.com)
